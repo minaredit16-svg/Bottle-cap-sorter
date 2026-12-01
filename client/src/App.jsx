@@ -124,10 +124,7 @@ export default function App() {
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <Pill ok={online}>{online ? "PI ONLINE" : "PI OFFLINE"}</Pill>
-          <button onClick={simulate}
-            className="rounded border border-amber-500/50 bg-amber-500/10 px-3 py-1.5 text-xs font-semibold text-amber-300 hover:bg-amber-500/20">
-            ⚙ Simulate Cap
-          </button>
+         
         </div>
       </header>
 
